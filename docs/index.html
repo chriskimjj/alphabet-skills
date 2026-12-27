@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alphabet Skills — Six keys for your AI</title>
+  <meta name="description" content="Try six one-letter shortcuts for AI chats and coding agents. Check the brief, simplify a reply or see what’s left.">
+  <meta name="theme-color" content="#f6f5f2">
+  <link rel="canonical" href="https://chriskimjj.github.io/alphabet-skills/">
+  <link rel="alternate" hreflang="en" href="https://chriskimjj.github.io/alphabet-skills/">
+  <link rel="alternate" hreflang="ko" href="https://chriskimjj.github.io/alphabet-skills/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://chriskimjj.github.io/alphabet-skills/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chriskimjj.github.io/alphabet-skills/">
+  <meta property="og:title" content="Alphabet Skills — Six keys for your AI">
+  <meta property="og:description" content="Try six one-letter shortcuts for AI chats and coding agents. Check the brief, simplify a reply or see what’s left.">
+  <meta property="og:image" content="https://chriskimjj.github.io/alphabet-skills/assets/share.jpg">
+  <meta property="og:image:alt" content="Alphabet Skills — Six keys for your AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="./" class="brand"><img src="assets/mark.svg" width="36" height="36" alt="">Alphabet Skills</a>
+    <nav aria-label="Main">
+      <a class="locale" lang="ko" hreflang="ko" href="ko/">한국어</a>
+      <a class="git" href="https://github.com/chriskimjj/alphabet-skills" aria-label="GitHub"><svg aria-hidden="true"><use href="assets/icons.svg#star"/></svg><span>GitHub</span></a>
+      <a class="cta" href="#get">Get started <svg aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap stage" aria-labelledby="headline">
+    <h1 id="headline">Six keys for your AI<span>.</span></h1>
+    <p class="intro">The prompts you keep typing, down to a single letter.</p>
+    <div class="demo">
+      <div class="instrument">
+        <div class="board" role="group" aria-label="Choose a shortcut">
+          <img width="1400" height="1162" src="assets/key-r.webp" alt="Alphabet Skills keypad" fetchpriority="high">
+          <button type="button" hidden data-key="r" aria-label="R · Restate" aria-pressed="true" aria-controls="sample-r"></button>
+          <button type="button" hidden data-key="e" aria-label="E · Explain" aria-pressed="false" aria-controls="sample-e"></button>
+          <button type="button" hidden data-key="n" aria-label="N · Next" aria-pressed="false" aria-controls="sample-n"></button>
+          <button type="button" hidden data-key="d" aria-label="D · Directory" aria-pressed="false" aria-controls="sample-d"></button>
+          <button type="button" hidden data-key="g" aria-label="G · Grill" aria-pressed="false" aria-controls="sample-g"></button>
+          <button type="button" hidden data-key="l" aria-label="L · Loop" aria-pressed="false" aria-controls="sample-l"></button>
+        </div>
+        <p class="hint" hidden>Choose a key to try it</p>
+        <noscript><a href="https://github.com/chriskimjj/alphabet-skills/blob/main/README.md">Read all six examples ↗</a></noscript>
+      </div>
+
+      <div class="panel">
+        <div class="pager" hidden>
+          <button type="button" data-step="-1" aria-label="Previous example"><svg aria-hidden="true"><use href="assets/icons.svg#prev"/></svg></button>
+          <span aria-hidden="true">1 / 6</span>
+          <button type="button" data-step="1" aria-label="Next example"><svg aria-hidden="true"><use href="assets/icons.svg#next"/></svg></button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <article id="sample-r">
+            <h2><span>R</span>Restate</h2>
+            <p class="purpose">Check what your AI understood before it starts.</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-r">Turn my notes into a launch email. Leave out the date. <kbd>r</kbd></p>
+              <button type="button" hidden data-copy="copy-r" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply">You want a launch email based on your notes, with no mention of the release date.</p>
+            <p class="note">Your AI stops here, before opening your notes.</p>
+          </article>
+          <article id="sample-e" hidden>
+            <h2><span>E</span>Explain</h2>
+            <p class="purpose">Get the last answer in plain language.</p>
+            <p class="context">The last reply said “Form friction drives abandonment.”</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-e"><kbd>e</kbd></p>
+              <button type="button" hidden data-copy="copy-e" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply">The signup form asks for too much. Every extra field gives people another reason to quit.</p>
+            <p class="note">Still too dense? Send <kbd>eee</kbd> for three passes.</p>
+          </article>
+          <article id="sample-n" hidden>
+            <h2><span>N</span>Next</h2>
+            <p class="purpose">Pick up a project right where you left it.</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-n"><kbd>n</kbd></p>
+              <button type="button" hidden data-copy="copy-n" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply">Remaining: Choose a subject line.<br>Evidence: The draft has two options.<br>Your action: Pick A or B.</p>
+            <p class="note">Three lines, grounded in the project or chat.</p>
+          </article>
+          <article id="sample-d" hidden>
+            <h2><span>D</span>Directory</h2>
+            <p class="purpose">Give the project a home before work starts.</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-d">Set up our first newsletter issue <kbd>d</kbd></p>
+              <button type="button" hidden data-copy="copy-d" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply"><samp>issue-01/<br>├─ PLAN.md<br>├─ drafts/<br>└─ assets/</samp>Start in PLAN.md. Add the topic for issue one.</p>
+            <p class="note">Creating folders and documents takes write access.</p>
+          </article>
+          <article id="sample-g" hidden>
+            <h2><span>G</span>Grill</h2>
+            <p class="purpose">Find the decisions hiding inside a vague plan.</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-g">Let’s launch a weekly newsletter <kbd>g</kbd></p>
+              <button type="button" hidden data-copy="copy-g" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply">1. Who gets it? I’d start with existing customers.<br>2. What’s the promise? I’d send one tip readers can use that week.</p>
+            <p class="note">Your AI records decisions as you settle them.</p>
+          </article>
+          <article id="sample-l" hidden>
+            <h2><span>L</span>Loop</h2>
+            <p class="purpose">Set the quality bar for each part of the work.</p>
+            <h3>You type</h3>
+            <div class="prompt">
+              <p id="copy-l">Polish this email <kbd>Lclarity.tone 8.5</kbd></p>
+              <button type="button" hidden data-copy="copy-l" aria-label="Copy example" title="Copy example"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            </div>
+            <h3>Sample reply</h3>
+            <p class="reply">How much time can I spend writing, reviewing and revising the email in total?</p>
+            <p class="note">Add <kbd>max 10 minutes</kbd> to start. Full review needs a clock and independent reviewers.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="get" aria-labelledby="start">
+    <div class="wrap">
+      <h2 id="start">Where do you use AI?</h2>
+      <div class="paths">
+        <section>
+          <h3><svg aria-hidden="true"><use href="assets/icons.svg#chat"/></svg> In a chat</h3>
+          <p class="apps">ChatGPT · Claude</p>
+          <p>Attach the text file to a chat. Send this message with it.</p>
+          <div class="snippet"><code id="chat">Use the attached Alphabet Skills.
+Show me one example with r.</code><button type="button" hidden data-copy="chat" aria-label="Copy chat message" title="Copy chat message"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button></div>
+          <div class="actions">
+            <a class="cta" href="https://github.com/chriskimjj/alphabet-skills/releases/latest/download/Alphabet-Skills-Chat.txt">Download TXT <svg aria-hidden="true"><use href="assets/icons.svg#download"/></svg></a>
+            <a href="https://github.com/chriskimjj/alphabet-skills/blob/main/CHAT.md">Save in a project <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+          </div>
+        </section>
+        <section>
+          <h3><svg aria-hidden="true"><use href="assets/icons.svg#terminal"/></svg> With a coding agent</h3>
+          <p class="apps">Claude Code · Codex · Hermes · OpenClaw · Aside</p>
+          <p>Open your project. Paste this request into your agent.</p>
+          <div class="snippet agent"><code id="agent">Install Alphabet Skills in this project.
+https://github.com/<wbr>chriskimjj/alphabet-skills
+Follow AGENTS.md and verify all six shortcuts.</code></div>
+          <div class="actions">
+            <button class="cta" data-copy="agent" type="button" hidden>Copy request <svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg></button>
+            <a href="https://github.com/chriskimjj/alphabet-skills/blob/main/INSTALL.md">Install manually <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+          </div>
+        </section>
+      </div>
+      <p class="first">Try it in a fresh message. <strong>Name my newsletter <kbd>r</kbd></strong><br>
+      You should get your request back in plain words, with no names suggested yet.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a href="./" class="brand"><img src="assets/mark.svg" width="36" height="36" alt="">Alphabet Skills</a>
+  <a href="https://github.com/chriskimjj/alphabet-skills/blob/main/README.md">Guide</a>
+  <a href="https://github.com/chriskimjj/alphabet-skills/releases/latest">Downloads</a>
+  <a href="https://github.com/chriskimjj/alphabet-skills"><svg aria-hidden="true"><use href="assets/icons.svg#star"/></svg> Star on GitHub</a>
+</footer>
+<div class="toast" role="status"></div>
+</body>
+</html>
